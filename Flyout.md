@@ -3,9 +3,10 @@ The flyout is a panel that flies out from the right hand side of the page. It is
 ```C#
 @inject Services.IFlyoutService Flyout
 ```
+There's a lot of magic to passing data to the content of the flyout, however it is done automatically and how to access the data is described below.
 
 ## Usage
-The flyout has a few basic methods, such as `Open` and `Close`, which do exactly what the names suggests. `Open` has a few things that are noteworthy. Open has two signatures:
+The flyout has a few basic methods, such as `Open` and `Close`, which do exactly as the names suggest. `Open` has a few things that are noteworthy. Open has two signatures:
 ```C#
 public void Open(string title, Type content);
 public void Open<T>(string title, Type content, T data);
