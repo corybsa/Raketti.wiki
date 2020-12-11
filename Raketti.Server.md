@@ -85,7 +85,7 @@ This contains app configuration strings. This file is not included in the projec
 }
 
 ```
-Just enter the proper credentials in the database connection string and come up with a super secure secret token.
+This file must be in the root of the Server solution. Just enter the proper credentials in the database connection string and come up with a super secure secret token.
 
 ## Program.cs
 Contains basic bootstrapping code. This file shouldn't have to be touched.
