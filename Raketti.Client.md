@@ -71,7 +71,7 @@ This file contains `@using` directives that will be global for the Client soluti
 This is the root component. All other components are child components of this one and this is the component that is bootstrapped in [Program.cs](https://github.com/corybsa/Raketti/wiki/Raketti.Client#programcs). This file performs PageNotFound and Authorization operations. More specifically this file checks if the user is authenticated and, if not, shows the login page.
 
 ## CustomAuthStateProvider.cs
-This is where the [JSON Web Token (JWT)](https://en.wikipedia.org/wiki/JSON_Web_Token) is generated. The JWT is used for API authentication and APIs that make use of the `Auth` attribute will check for a valid JWT.
+This is where the [JSON Web Token (JWT)](https://en.wikipedia.org/wiki/JSON_Web_Token) is checked. The JWT is used for API authentication and APIs that make use of the `Auth` attribute will check for a valid JWT.
 
 ## Program.cs
 This contains the `Main` method of the Client solution. This is where services are registered for dependency injection.
