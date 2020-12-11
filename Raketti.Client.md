@@ -62,7 +62,7 @@ The implementation of `Login` and `Check` are very similar, so let's just look a
 The shared folder contains Razor components that are not pages, but components that may be used in multiple places. There's nothing stopping you from embedding a page into another page, but the convention is that if a component is going to be embedded in a page it should go into the shared folder.
 
 ### MainLayout.razor
-This file contains the layout of the UI. Most notably, the side navigation, top bar, and flyout are declared here. This also uses the `TelerikLayout` which allows use of Telerik components.
+This file contains the layout of the UI. Most notably, the side navigation, top bar, and [Flyout](https://github.com/corybsa/Raketti/wiki/Flyout) are declared here. This also uses the `TelerikLayout` which allows use of Telerik components.
 
 ## _Imports.razor
 This file contains `@using` directives that will be global for the Client solution.
