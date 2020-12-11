@@ -5,7 +5,7 @@ dotnet watch run
 ```
 
 ## Controllers
-Controller classes can be decorated with the `[Auth]` attribute to require users to be authenticated to access any API in the file. If the class has the `[Auth]` attribute but certain APIs don't require authentication then individual endpoints can be decorated with the `[AllowAnonymous]` attribute. If an endpoint is restricted to certain roles then the `[Auth]` attribute will have to be used again on that endpoint. Examples can be found in the [TestController](https://github.com/corybsa/Raketti/wiki/Raketti.Server#testcontroller) section.
+Controller classes can be decorated with the `[Auth]` attribute to require users to be authenticated to access any API in the file. If the class has the `[Auth]` attribute but certain APIs don't require authentication then individual endpoints can be decorated with the `[AllowAnonymous]` attribute. If an endpoint is restricted to certain roles then the `[Auth]` attribute will have to be used again on that endpoint. Examples can be found in the [TestController section](https://github.com/corybsa/Raketti/wiki/Raketti.Server#testcontroller).
 
 ### AuthController
 This controller provides two API endpoints:
