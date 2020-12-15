@@ -69,7 +69,7 @@ This contains app configuration strings. This file is not included in the projec
 ```json
 {
     "ConnectionStrings": {
-        "MSSQL": "user id=<USERID>;password=<PASSWORD>;database=<DATABASE>;data source=<SOURCE>;Integrated Security=true; Column Encryption Setting=enabled"
+        "MSSQL": "user id=<USERID>;password=<PASSWORD>;database=<DATABASE>;data source=<SOURCE>; Column Encryption Setting=enabled"
     },
     "AppSettings": {
         "Token": "SECRET TOKEN HERE"
