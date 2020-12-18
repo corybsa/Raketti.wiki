@@ -10,7 +10,7 @@ This folder is where Razor components are created. Razor components can be decor
   - The `@page` directive defines the URL where the page can be accessed, also called a route. In this case the URL would be `example.com/counter`.
 - `@attribute [Authorize]`
   - The `@attribute` directive can be used to add many attributes to a Razor component. In this case it's adding the `[Authorize]` attribute which will make the page accessible only to users who have authenticated with the application.
-  - This directive can also take a single policy to enforce.
+  - This directive can also take a single [policy to enforce](https://github.com/corybsa/Raketti/wiki/Policy-Authorization).
   - This directive can be used on individual methods as well.
 - `@using`
   - The `@using` directive allows the use of types in a namespace so that you do not have to qualify the use of a type in that namespace.
