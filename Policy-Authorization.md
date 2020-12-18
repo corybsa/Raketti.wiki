@@ -51,24 +51,24 @@ builder.Services.AddAuthorizationCore(config =>
 Then policies can be used on a component or method using the [`@attribute [Authorize] directive`](https://github.com/corybsa/Raketti/wiki/Authorize-attribute) like so:
 ```C#
 @page "/counter"
-@attribute [Authorize(Policy = Policies.IsTeacher)]
+@attribute [Authorize]
 @using Auth
 
 <h1>Counter</h1>
 
 <p>Current count: @currentCount</p>
 
-<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+<AuthorizeView Policy="@Policies.IsAdmin">
+    <button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+</AuthorizeView>
 
 @code {
     private int currentCount = 0;
 
-    // restrict this particular method to admins
-    [Authorize(Policy = Policies.IsAdmin)]
     private void IncrementCount()
     {
         currentCount += 2;
     }
 }
 ```
-This will restrict pages to users with the Teacher role and only let users with the Admin role to execute the `IncrementCount` method.
+This will restrict pages to users with the Teacher, Admin, and Global Admin roles and only let users with the Admin, and Global Admin roles see the button.
