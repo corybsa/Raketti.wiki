@@ -39,12 +39,10 @@ This will restrict the page to logged in users.
 @code {
     private int currentCount = 0;
 
-    // restrict this particular method to admins
-    [Authorize(Policy = Policies.IsAdmin)]
     private void IncrementCount()
     {
         currentCount += 2;
     }
 }
 ```
-In this example we're using the `[Authorize]` attribute as a page guard and a method guard. The usage as a page guard will let users with the Teacher, Admin, and Global Admin roles view the page. As a method guard, only users with the Admin role can execute the marked method.
+In this example we're using the `[Authorize]` directive as a page guard which will let users with the Teacher, Admin, and Global Admin roles view the page.
