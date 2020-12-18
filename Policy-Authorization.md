@@ -48,7 +48,7 @@ builder.Services.AddAuthorizationCore(config =>
 });
 ```
 
-Then policies can be used on a component or method like so:
+Then policies can be used on a component or method using the [`@attribute [Authorize] directive`](https://github.com/corybsa/Raketti/wiki/Authorize-attribute) like so:
 ```C#
 @page "/counter"
 @attribute [Authorize(Policy = Policies.IsTeacher)]
