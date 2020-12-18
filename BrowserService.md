@@ -137,10 +137,20 @@ This line sets the browser resize event to the `BrowserHasResized` method and wh
 ```C#
 int height = await BrowserService.GetHeight();
 ```
-which calls a method of the BrowserService, which calls a JS method, which returns a value back to the BrowserService, which gets assigned to a variable called height. Make sense? Good.
+which calls a method of the BrowserService that interfaces with JavaScript.
 
-Then we **must** call
+It may be unnecessary to explain the call stack, but it would look something like this:
+1. Browser was resized
+2. JS invokes `Raketti.Client::OnBrowserResize`
+3. C# invokes the method assigned to `BrowserService::OnResize`, in this case `BrowserHasResized`
+4. C# invokes `BrowserService::GetHeight`
+5. C# invokes the JS method `raketti.getHeight`
+6. JS returns the value of `window.innerHeight`
+7. C# returns the value returned by `raketti.getHeight`
+8. C# assigns the value to a CSS style
+
+Once we have our value we can use it however we want, in this case the height of the browser is used as a dynamic style. Then we **must** call
 ```C#
 StateHasChanged();
 ```
-to tell Blazor that there are potential changes to the UI that should be redrawn. And once we have our value we can use it however we want, in this case the height of the browser is used as a dynamic style.
+to tell Blazor that there are potential changes to the UI that should be redrawn.
