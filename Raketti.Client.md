@@ -8,7 +8,7 @@ The `js` folder contains a file called `utilities.js`. There are some things tha
 This folder is where Razor components are created. Razor components can be decorated with directives. Common useful directives include the following:
 - `@page "/counter"`
   - The `@page` directive defines the URL where the page can be accessed, also called a route. In this case the URL would be `example.com/counter`.
-- `@attribute [Authorize]`
+- [`@attribute [Authorize]`](https://github.com/corybsa/Raketti/wiki/Authorize-attribute)
   - The `@attribute` directive can be used to add many attributes to a Razor component. In this case it's adding the `[Authorize]` attribute which will make the page accessible only to users who have authenticated with the application.
   - This directive can also take a single [policy to enforce](https://github.com/corybsa/Raketti/wiki/Policy-Authorization).
   - This directive can be used on individual methods as well.
