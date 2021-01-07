@@ -46,7 +46,7 @@ This defines an attribute to be used on API endpoints. It will check if a user i
 ### Helper.cs
 This file contains helper methods, most notably is `ExecStoredProcedure`.
 
-#### ExecStoredprocedure
+#### ExecStoredProcedure
 This method establishes a connection to the database, executes the specified stored procedure, closes the connection, and returns the data retrieved from the stored procedure.
 
 Examples of how to use this method are below:
